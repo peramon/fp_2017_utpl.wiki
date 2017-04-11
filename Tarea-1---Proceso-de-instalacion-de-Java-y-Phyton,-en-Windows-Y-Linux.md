@@ -1,11 +1,11 @@
-# Proceso de instalacion de Java y Phyton, en Windows Y Linux
-###  Nombre: Paul Ramon
-###  Componente: Fundamentos de programación
-###  Fecha:11/04/2017
+# **Proceso de instalacion de Java y Phyton, en Windows Y Linux**
+- Nombre: Paul Ramon
+- Componente: Fundamentos de programación
+- Fecha:11/04/2017
 
-# Instalación de Java en Windows y Linux
+# **Instalación de Java en Windows y Linux**
 
-## -Windows
+## - **Windows**
 
  ### 1.- Primeramente nos dirigimos al sitio oficial de java en oracle, para descargar el kit que contiene todo lo necesario para programar, una vez dentro de este sitio seleccionamos la versión mas actual y que esta sea compatible con nuestra versión de Windows, aceptamos la licencia y procedemos a descargar.
 
@@ -27,7 +27,7 @@
 
 ![](http://k43.kn3.net/199AA7554.jpg)
 
-##  -Linux
+##  - **Linux**
 
 ### 1.- Primeramente debes revisar si la arquitectura de tu sistema operativo es 32-bit o 64-bit. Abre la terminal y ejecuta el siguiente comando:
 Escribe/Copia/Pega: file /sbin/init
@@ -85,9 +85,9 @@ export PATH
 
 ![](http://1.bp.blogspot.com/-FlM1CS0On-I/U6FbTspQmAI/AAAAAAAADCU/Z9YWU4_tVuo/s1600/Captura+de+pantalla+de+2014-06-18+11:26:12.png)
 
-# Instalación de Phyton en Windows y Linux
+# **Instalación de Phyton en Windows y Linux**
 
-## Windows
+## - **Windows**
 
 ### 1.- Primeramente entramos en la página de phyton, nos dirigimos a descargas, descargamos una version que sea reciente y compatible con nuestro sistema operativo en este caso windows.
 
@@ -101,7 +101,7 @@ export PATH
 
 ![](https://i.stack.imgur.com/24mqb.jpg)
 
-## Linux
+## - **Linux**
 
 ### 1.- Primeramente amos a la pagina web oficial de Python y descargamos un archivo con la extensión (.tar.xz).
   
@@ -119,7 +119,7 @@ export PATH
 
 ![](http://3.bp.blogspot.com/-FxlvWNiKQjI/Vpphd0nKxaI/AAAAAAAAAcA/R0gLbMl1Z3w/s320/8.jpg)
 
-## Bibliografia
+## **Bibliografia**
 
 * https://www.java.com/es/download/help/download_options.xml
 * https://devcode.la/tutoriales/instalacion-de-java-en-windows/
