@@ -31,3 +31,9 @@ Este paradigma de programación tienen como objetivo principal el uso de funcion
 ## * Orientada a Objetos
 
 La programación orientada a objetos, como su nombre lo indica, es toda aquella que se basa en la construcción de objetos y sus métodos, para que puedan interactuar entre ellos. Este tipo de programación se basa principalmente en el diseño del sistema y utiliza varias técnicas.
+
+# **Bibliografia**
+
+- http://michelletorres.mx/paradigmas-de-programacion/
+- https://www.infor.uva.es/~cvaca/asigs/docpar/intro.pdf
+- http://www.4rsoluciones.com/blog/que-son-los-paradigmas-de-programacion-2/
