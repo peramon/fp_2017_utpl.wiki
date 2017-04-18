@@ -1,4 +1,8 @@
+## Elaborar una miniespecificación para el promedio de dos notas ingresadas desde teclado.
+
+
 Inicio
+
       nota_1 (d[1-n])
       nota_2 (d[1-n])
       promedio (d[1-n])
