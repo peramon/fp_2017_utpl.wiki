@@ -1,4 +1,4 @@
-                                                 #ELABORAR UN VIDEOJUEGO
+#ELABORAR UN VIDEOJUEGO
 ### Nombre: PAUL RAMON
 ### Fecha: 26/06/2017
 ### Tema del video-juego: SHOOT
