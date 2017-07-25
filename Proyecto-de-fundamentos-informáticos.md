@@ -1,10 +1,12 @@
-# ELABORAR UN VIDEOJUEGO
-### Nombre: Paul Ramon
+                                                 # ELABORAR UN VIDEOJUEGO
+### Nombre: PAUL RAMON
 ### Fecha: 26/06/2017
-### Tema del videojuego: Shoot
+### Tema del video-juego: SHOOT
 ### Objetivos
-* Experimentar la programación en base a phyton realizando un videojuego, asi como sus diversas funciones.
+* Experimentar la programación en base a phyton realizando un videojuego, así como sus diversas funciones.
 * Conocer herramientas que ofrece pilas-engine.
+* Buscar nuevas formas de hacer código de una manera mas dinámica y controlada.
+* Tratar de buscar todos los recursos que nos brindas los diferentes software de desarrollo.
 * Realizar un videojuego para afianzar los conocimientos adquiridos.
 ### Marco Teórico
 * Pilas-Engine: es multiplataforma funciona en Windows, Gnu/Linux y Mac OS X. Cualquier persona puede utilizar el motor
@@ -12,7 +14,7 @@ Completamente en castellano: la documentación, los tutoriales y el código prog
 * Python: Es un lenguaje de programación interpretado cuya filosofía hace hincapié en una sintaxis que favorezca un código legible. Se trata de un lenguaje de programación multiparadigma, ya que soporta orientación a objetos, programación imperativa y, en menor medida, programación funcional.
 * Videojuego: Un videojuego o juego de vídeo es un juego electrónico en el que una o más personas interactúan, por medio de un controlador, con un dispositivo que muestra imágenes de vídeo. Este dispositivo electrónico, conocido genéricamente como plataforma, puede ser una computadora, una máquina arcade, una videoconsola o un dispositivo portátil (un teléfono móvil, por ejemplo). Los videojuegos son, año por año, una de las principales industrias del arte y el entretenimiento.
 ### Desarrollo del Juego
-El juego desarrollado se trata de una nave que puede esquivar y a las vez disparar y destruir unos planetas que caen aleatoriamente, la nave es controlada por las teclas arriba, izquierda y derecha y con la spacebar la nave puede disparar
+El juego desarrollado se trata de un pingüino que puede esquivar y a las vez disparar y destruir unas nubes que le lanzan poderes, estos se generan en pantalla de forma aleatoria, el pingüino es controlada por las teclas, izquierda y derecha y con el boton derecho del mouse el pingüino puede disparar.
 ### Manual de Funcionamiento
 1. En el menú aparecen los controles
 2. Esquivar las balas de las nubes enemigas
