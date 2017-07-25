@@ -23,6 +23,6 @@ El juego desarrollado se trata de un pingüino que puede esquivar y a las vez di
 5. Durar el mayor tiempo posible
 6. En caso de perder podrá volver a empezar de nuevo el juego
 ### Conclusión
-Con el desarrollo de este juego aprendí mas sobre python, así como de la herramienta pilasengine, y logre reforzar mas mis conocimientos, desarrollando cosas nuevas
+Con el desarrollo de este juego aprendí mas sobre python, así como de la herramienta pilasengine, y logre reforzar mas mis conocimientos, desarrollando cosas nuevas, lo que me llevo a enfatizar mas a fondo sobre  como se programan los objetos, así mismo logre culminar con bien dicho proyecto.
 ### Anexos
 ![](https://www.facebook.com/#)
