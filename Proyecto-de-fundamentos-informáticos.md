@@ -14,8 +14,12 @@ Completamente en castellano: la documentación, los tutoriales y el código prog
 ### Desarrollo del Juego
 El juego desarrollado se trata de una nave que puede esquivar y a las vez disparar y destruir unos planetas que caen aleatoriamente, la nave es controlada por las teclas arriba, izquierda y derecha y con la spacebar la nave puede disparar
 ### Manual de Funcionamiento
-1.- Disparar y esquivar nubes
-2.- Durar el mayor tiempo posible
+1. En el menú aparecen los controles
+2. Esquivar las balas de las nubes enemigas
+3. Disparar a las nubes enemigas
+4. Esquivar las nubes destruidas para no morir
+5. Durar el mayor tiempo posible
+6. En caso de perder podrá volver a empezar de nuevo el juego
 ### Conclusión
 Con el desarrollo de este juego aprendí mas sobre python, así como de la herramienta pilasengine, y logre reforzar mas mis conocimientos, desarrollando cosas nuevas
 ### Anexos
